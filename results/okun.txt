@@ -1,0 +1,25 @@
+                             OLS Regression Results                            
+===============================================================================
+Dep. Variable:     Change_Unemployment   R-squared:                       0.062
+Model:                             OLS   Adj. R-squared:                  0.021
+Method:                  Least Squares   F-statistic:                     4.157
+Date:                 Fri, 18 Dec 2026   Prob (F-statistic):             0.0531
+Time:                         16:15:33   Log-Likelihood:                -31.023
+No. Observations:                   25   AIC:                             66.05
+Df Residuals:                       23   BIC:                             68.48
+Df Model:                            1                                         
+Covariance Type:                   HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.5840      0.277      2.107      0.046       0.011       1.157
+GDP_Growth    -0.0991      0.049     -2.039      0.053      -0.200       0.001
+==============================================================================
+Omnibus:                       10.145   Durbin-Watson:                   2.485
+Prob(Omnibus):                  0.006   Jarque-Bera (JB):                8.574
+Skew:                           1.089   Prob(JB):                       0.0137
+Kurtosis:                       4.867   Cond. No.                         9.74
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 1 lags and without small sample correction
