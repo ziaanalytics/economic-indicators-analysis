@@ -87,7 +87,7 @@ The analysis uses a small annual sample and simplified econometric specification
 
 BS Economics | Economic Research | Data Analytics | Applied Econometrics
 
-GitHub: https://github.com/zkyot
+GitHub: GitHub: https://github.com/ziaanalytics
 
 LinkedIn: https://www.linkedin.com/in/zia-developer/
 
