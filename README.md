@@ -1,98 +1,121 @@
 # Pakistan Macroeconomic and Econometric Analysis (2000–2025)
 
-An empirical analysis of Pakistan's economic growth, inflation and unemployment using Python, World Bank data and applied econometric techniques.
+An independent economic research project examining Pakistan's
+macroeconomic performance using World Bank data, Python and
+applied econometric methods.
 
-## Project Objectives
+**Author:** Ziaullah Khan
 
-- Examine Pakistan's macroeconomic performance.
-- Investigate relationships between key economic indicators.
-- Empirically test Okun's Law and the traditional Phillips Curve.
-- Examine inflation persistence using dynamic regression.
-- Evaluate stationarity and regression assumptions.
+## Project Resources
 
-## Data Source
+- [Interactive Dashboard](https://ziaanalytics.github.io/economic-indicators-analysis/)
+- [Executive Research Report](reports/Pakistan_Macroeconomic_Executive_Report.pdf)
+- [Analysis Notebook](notebooks/Pakistan_Economic_Analysis.ipynb)
+- [Economic Dataset](Data/pakistan_economic_data.csv)
 
-World Bank World Development Indicators (WDI), retrieved through the World Bank API.
+## Project Overview
 
-- GDP growth
-- Consumer price inflation
-- Unemployment
-- GDP per capita (current US dollars)
-
-Study period: 2000–2025.
-
-## Tools and Technologies
-
-Python | Pandas | NumPy | Matplotlib | Seaborn | Statsmodels | SciPy | Google Colab
+- 26 annual observations covering 2000–2025
+- 104 validated economic indicator observations
+- 7 successful data integrity checks
+- 3 principal econometric models
+- 25 leave-one-year-out sensitivity estimations
 
 ## Methodology
 
-- API-based data extraction
+- World Bank API data extraction
 - Data cleaning and validation
-- Exploratory data analysis
-- Descriptive statistics
-- Correlation analysis
+- Exploratory and descriptive analysis
+- Pearson and Spearman correlation
 - Ordinary Least Squares regression
-- Breusch-Pagan diagnostic testing
-- HAC-robust standard errors
-- Augmented Dickey-Fuller stationarity testing
-- First differencing and logarithmic transformations
-- Dynamic inflation modeling
+- Augmented Dickey-Fuller stationarity tests
+- Residual diagnostic testing
+- HAC-robust statistical inference
+- Dynamic inflation modelling
+- Robustness and sensitivity analysis
+
+## Macroeconomic Overview
+
+![Macroeconomic Overview](visualizations/macroeconomic_overview.png)
+
+## Econometric Results
+
+| Model | Observations | R² | HAC Model P-value |
+|---|---:|---:|---:|
+| Okun's Law | 25 | 0.0616 | 0.0628 |
+| Phillips Curve | 26 | 0.0573 | 0.3566 |
+| Dynamic Inflation Model | 25 | 0.3205 | 0.0486 |
 
 ## Key Findings
 
-| Model | R² | HAC model p-value |
-|---|---:|---:|
-| Okun's Law | 0.0616 | 0.0531 |
-| Phillips Curve | 0.0573 | 0.3376 |
-| Dynamic inflation model | 0.3205 | 0.0486 |
+- GDP growth has a negative but statistically insignificant
+  association with unemployment changes at the 5% level.
 
-- GDP growth exhibited a negative but statistically insignificant relationship with unemployment changes at the 5% level.
-- The traditional Phillips Curve was not supported by the estimated relationship.
-- Lagged inflation was statistically significant (p = 0.015), suggesting inflation persistence.
-- The dynamic inflation model explained approximately 32.1% of in-sample inflation variation.
+- The traditional inverse Phillips Curve relationship
+  is not supported by the estimated specification.
 
-## Visualizations
+- Lagged inflation has a positive estimated coefficient of
+  0.5565 and a HAC p-value of 0.0150.
 
-### GDP Growth
+- Inflation persistence remains statistically significant
+  across three tested HAC lag lengths.
 
-![GDP Growth](visualizations/GDP_Growth.png)
+- The AR(1) specification is preferred by AIC and BIC
+  over the expanded dynamic inflation model.
 
-### Okun's Law
-
-![Okun's Law](visualizations/okuns_law.png)
-
-### Phillips Curve
-
-![Phillips Curve](visualizations/phillips_curve.png)
-
-### Actual vs Fitted Inflation
+## Dynamic Inflation Model
 
 ![Dynamic Inflation Model](visualizations/dynamic_inflation_model.png)
 
-## Reproduce the Analysis
+## Robustness Analysis
 
-1. Clone this repository.
-2. Install dependencies using `pip install -r requirements.txt`.
-3. Open the Jupyter notebook in Google Colab or Jupyter.
-4. Execute the notebook cells sequentially.
+![Robustness Analysis](visualizations/dynamic_model_robustness.png)
+
+## Repository Structure
+
+    Data/            Economic datasets
+    notebooks/       Documented econometric notebook
+    results/         Statistical and regression outputs
+    visualizations/  Economic and econometric charts
+    docs/            Interactive dashboard
+    reports/         Executive research report
+
+## Reproducing the Analysis
+
+Install the required Python packages:
+
+    pip install -r requirements.txt
+
+Open notebooks/Pakistan_Economic_Analysis.ipynb
+in Jupyter or Google Colab.
+
+The notebook uses a fixed published dataset by default
+and does not require personal Google Drive access.
+
+An optional World Bank API refresh is available.
+Historical revisions may change the estimated results.
 
 ## Limitations
 
-The analysis uses a small annual sample and simplified econometric specifications. Results may be sensitive to structural breaks, omitted variables and lag selection. The models are exploratory and do not establish causality or validated forecasting accuracy.
+The analysis uses a small annual sample.
+Potential structural breaks, omitted variables,
+residual non-normality and influential observations
+limit the strength of econometric conclusions.
+
+Results are exploratory and do not establish
+causality or validated out-of-sample forecast accuracy.
+
+## Data Source
+
+World Bank - World Development Indicators
+
+https://data.worldbank.org/country/pakistan
 
 ## Author
 
-**Ziaullah Khan**
+Ziaullah Khan
 
-BS Economics | Economic Research | Data Analytics | Applied Econometrics
+Economics | Financial Analytics | Applied Econometrics
 
-GitHub: GitHub: https://github.com/ziaanalytics
-
-LinkedIn: https://www.linkedin.com/in/zia-developer/
-
-## Data Reference
-
-World Bank, World Development Indicators.
-
-https://data.worldbank.org/country/pakistan
+- [GitHub](https://github.com/ziaanalytics)
+- [LinkedIn](https://www.linkedin.com/in/zia-developer/)
