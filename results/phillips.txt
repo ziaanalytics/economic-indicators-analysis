@@ -2,9 +2,9 @@
 ==============================================================================
 Dep. Variable:              Inflation   R-squared:                       0.057
 Model:                            OLS   Adj. R-squared:                  0.018
-Method:                 Least Squares   F-statistic:                    0.9572
-Date:                Fri, 18 Dec 2026   Prob (F-statistic):              0.338
-Time:                        16:15:33   Log-Likelihood:                -84.260
+Method:                 Least Squares   F-statistic:                    0.8836
+Date:                Sun, 20 Dec 2026   Prob (F-statistic):              0.357
+Time:                        09:11:44   Log-Likelihood:                -84.260
 No. Observations:                  26   AIC:                             172.5
 Df Residuals:                      24   BIC:                             175.0
 Df Model:                           1                                         
@@ -12,8 +12,8 @@ Covariance Type:                  HAC
 ================================================================================
                    coef    std err          t      P>|t|      [0.025      0.975]
 --------------------------------------------------------------------------------
-const            7.4044      2.017      3.671      0.001       3.242      11.567
-Unemployment     0.7243      0.740      0.978      0.338      -0.804       2.252
+const            7.4044      2.099      3.527      0.002       3.072      11.737
+Unemployment     0.7243      0.771      0.940      0.357      -0.866       2.315
 ==============================================================================
 Omnibus:                       13.724   Durbin-Watson:                   0.989
 Prob(Omnibus):                  0.001   Jarque-Bera (JB):               13.197
@@ -22,4 +22,4 @@ Kurtosis:                       5.011   Cond. No.                         5.57
 ==============================================================================
 
 Notes:
-[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 1 lags and without small sample correction
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 1 lags and with small sample correction

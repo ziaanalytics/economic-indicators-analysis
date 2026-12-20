@@ -1,4 +1,4 @@
-Variable,ADF Statistic,P-value,Lags,Decision
-D_Unemployment,-6.084593224496867,1.0719309087610068e-07,0,Reject unit root
-D_GDP_Per_Capita,-2.3530826338542066,0.15541849905724214,2,Fail to reject unit root
-D_Inflation,-4.507098941358152,0.00019091290220280937,1,Reject unit root
+Variable,Specification,ADF_Statistic,P_Value,Selected_Lags,Observations,Critical_Value_5Pct,Decision
+D_Unemployment,c,-6.084593224496867,1.0719309087610068e-07,0,24,-2.9922162731481485,Reject unit root
+D_Inflation,c,-4.507098941358152,0.00019091290220280937,1,23,-2.998499866852963,Reject unit root
+Log_GDP_Per_Capita_Growth_Pct,c,-2.0169004334371428,0.279212362963554,2,22,-3.005425537190083,Fail to reject unit root

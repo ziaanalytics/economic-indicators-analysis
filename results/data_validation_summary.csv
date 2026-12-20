@@ -1,0 +1,8 @@
+Validation_Check,Status
+Correct number of records,PASS
+No duplicate years,PASS
+Complete reporting period,PASS
+No missing values,PASS
+Valid unemployment rates,PASS
+Positive GDP per capita,PASS
+Finite indicator values,PASS

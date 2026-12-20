@@ -1,0 +1,3 @@
+Variable,Specification,ADF_Statistic,P_Value,Selected_Lags,Observations,Critical_Value_5Pct,Decision
+Log_GDP_Per_Capita,c,-3.032511574096786,0.03196776800970934,2,23,-2.998499866852963,Reject unit root
+Log_GDP_Per_Capita,ct,-1.1644103950220104,0.9175446044122619,2,23,-3.6221875096572695,Fail to reject unit root
